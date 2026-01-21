@@ -13,5 +13,9 @@
                 <returnType type="Boolean" />
             </property>
         </propertyGroup>
+        <propertyGroup caption="System">
+            <systemProperty key="Name" />
+            <systemProperty key="TabIndex" />
+        </propertyGroup>
     </properties>
 </widget>

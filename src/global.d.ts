@@ -1,11 +1,7 @@
 declare global {
+    var mx: any;
     interface Window {
-        mx?: {
-            ui: {
-                rootElement: HTMLElement;
-                getContentForm: () => any;
-            };
-        }
+        mx?: any;
     }
 }
 
