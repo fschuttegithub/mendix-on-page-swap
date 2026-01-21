@@ -1,7 +1,12 @@
 {
   "extends": "@mendix/pluggable-widgets-tools/configs/tsconfig.base",
   "compilerOptions": {
-    "baseUrl": "./"
+    "jsx": "react",
+    "baseUrl": "./",
+    "jsx": "react"
   },
-  "include": ["./src", "./typings"]
+  "include": [
+    "./src",
+    "./typings"
+  ]
 }

@@ -4,14 +4,13 @@
  * @author Mendix Widgets Framework Team
  */
 import { CSSProperties } from "react";
-import { ActionValue, DynamicValue } from "mendix";
+import { DynamicValue } from "mendix";
 
 export interface OnPageSwapContainerProps {
     name: string;
     class: string;
     style?: CSSProperties;
     tabIndex?: number;
-    onSwapAction?: ActionValue;
     enabled: DynamicValue<boolean>;
 }
 
@@ -26,6 +25,5 @@ export interface OnPageSwapPreviewProps {
     readOnly: boolean;
     renderMode: "design" | "xray" | "structure";
     translate: (text: string) => string;
-    onSwapAction: {} | null;
     enabled: string;
 }

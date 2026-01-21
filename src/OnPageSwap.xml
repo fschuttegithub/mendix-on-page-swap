@@ -7,10 +7,6 @@
     <icon/>
     <properties>
         <propertyGroup caption="General">
-            <property key="onSwapAction" type="action" required="true">
-                <caption>On Swap Action</caption>
-                <description>The action to trigger when the page is swapped.</description>
-            </property>
             <property key="enabled" type="expression" defaultValue="true">
                 <caption>Enabled</caption>
                 <description>Expression to enable/disable the listener.</description>
